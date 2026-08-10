@@ -1,13 +1,5 @@
 # Building the Ridership Dataset
 
-A starter project for organizing the SQL work, data files, and supporting materials used to build a bike-share ridership dataset.
-
-## Folder Guide
-
-- `data/` — Raw and cleaned data files used in the project.
-- `docs/` — Project notes, assignment instructions, and reference materials.
-- `output/` — Query results, exported tables, and other generated deliverables.
-
 In this project, I built linear regression models to predict daily Citi Bike ridership from weather, calendar, and time-trend information. Before modeling, I used the cleaned daily dataset and made sure the ride date was stored as a date field. I used day-of-week dummy variables so the model could use weekday information, and I used `days_since_launch` to represent the overall growth of Citi Bike over time. I also checked that the weather columns were included correctly in the feature list. In particular, the cleaned dataset used the column names `precip_in` and `wind_speed_knots`, so I corrected the model feature list to include them.
 
 My core model used temperature, precipitation, wind speed, the time trend, and day-of-week indicators. I split the data into 80% training data and 20% test data, using a fixed random state so the results were reproducible. The core model had a test R² of 0.7505. This means it explained about 75% of the variation in daily ridership on unseen test data. Its test MAE was about 6,987 rides, meaning that the prediction was typically off by roughly 6,987 rides per day. The test RMSE was about 8,876 rides, which showed that some days had larger prediction errors.
