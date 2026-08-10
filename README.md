@@ -1,4 +1,4 @@
-# Building the Ridership Dataset
+# Citi Bike Ridership Prediction Modeling
 
 In this project, I built linear regression models to predict daily Citi Bike ridership from weather, calendar, and time-trend information. Before modeling, I used the cleaned daily dataset and made sure the ride date was stored as a date field. I used day-of-week dummy variables so the model could use weekday information, and I used `days_since_launch` to represent the overall growth of Citi Bike over time. I also checked that the weather columns were included correctly in the feature list. In particular, the cleaned dataset used the column names `precip_in` and `wind_speed_knots`, so I corrected the model feature list to include them.
 
